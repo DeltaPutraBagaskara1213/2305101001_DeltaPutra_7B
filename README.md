@@ -28,6 +28,7 @@ selama satu semester.
 | 07 | Database Android | [modul-07](https://github.com/DeltaPutraBagaskara1213/2305101001_DeltaPutra_7B/tree/main/modul-07) |
 | 08 | Web service Android | [modul-08](https://github.com/DeltaPutraBagaskara1213/2305101001_DeltaPutra_7B/tree/main/modul-08) |
 | 09 | Publikasi Android | [modul-09](https://github.com/DeltaPutraBagaskara1213/2305101001_DeltaPutra_7B/tree/main/modul-09) |
+| 10 | Sensor Android | [modul-10](https://github.com/DeltaPutraBagaskara1213/2305101001_DeltaPutra_7B/tree/main/modul-10) |
 
 ## Cara Menjalankan Aplikasi
 
